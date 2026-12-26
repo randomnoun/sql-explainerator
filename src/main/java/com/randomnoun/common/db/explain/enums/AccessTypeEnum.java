@@ -23,6 +23,11 @@ public enum AccessTypeEnum {
 	UNIQUE_KEY("eq_ref", "uniqueKey", "Unique Key Lookup",  
 	  "Low - The optimizer is able to find an index that it can use to retrieve required records.\n" + // green
 	  "Fast because the index search leads directly to the page with all the row data"),
+
+	// @TODO get help text
+	FULLTEXT("fulltext", "fulltext", "Fulltext",  
+	  "Low - The optimizer is able to find an index that it can use to retrieve required records.\n" + // orange
+	  "Fast because the index search leads directly to the page with all the row data"),
 	
 	CONST("const", "singleRow", "Single Row\n(constant)",  
 	  "Very low cost"),  // blue
@@ -31,7 +36,6 @@ public enum AccessTypeEnum {
 	  "Medium - partial index scan"),  // orange
 
 	; 
-	
 	
 	private String jsonValue;
 	private String label;
